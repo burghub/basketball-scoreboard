@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Scoreboard</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Basketball Scoreboard</h1>
+    </header>
+    <main>
+        <div class="container">
+            <div class="teams">
+
+            <!-- HOME TEAM -->
+                <div class="team" id="home-team">
+                    <h2>HOME</h2>
+                    <div class="scorecard" id="home-score">0</div>
+                    <div class="buttons">
+                        <button onclick="incrementScoreHome1(), updateLeader()">+1</button>
+                        <button onclick="incrementScoreHome2(), updateLeader()">+2</button>
+                        <button onclick="incrementScoreHome3(), updateLeader()">+3</button>
+                    </div>
+                </div>
+
+            <!-- AWAY TEAM -->
+                <div class="team" id="away-team">
+                    <h2>GUEST</h2>
+                    <div class="scorecard" id="guest-score">0</div>
+                    <div class="buttons">
+                        <button onclick="incrementScoreGuest1(),updateLeader()">+1</button>
+                        <button onclick="incrementScoreGuest2(),updateLeader()">+2</button>
+                        <button onclick="incrementScoreGuest3(),updateLeader()">+3</button>
+                    </div>
+                </div>
+           </div>
+
+           <!-- New game and such -->
+            <div class="footer">
+                <button class="reset-btn" onclick="resetScores()">New Game</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Burg</p>
+    </footer>
+</html>
+
+ <!-- Add new game button -->
+  <!-- Highlight the leader -->
+   <!-- Add a few more counters (period, fouls, timer) -->
+    <!-- Change the design -->
